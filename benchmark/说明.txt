@@ -1,0 +1,25 @@
+Benchmark-v1主要是实体查询、关系查询、定义查询（30题）
+Benchmark-v2主要多跳推理、对比问题、综合归纳、缺信息补检索（20题）
+Benchmark-v4:
+40% 多跳推理：测试跨实体关系推理能力
+30% 交集推理：测试多条件筛选与集合推理能力
+20% 全局总结：测试全局知识整合能力
+10% 枚举：测试知识覆盖能力
+
+AgenticGraphRAG  总题数: 30 正确数: 26 准确率: 86.67%
+GraphRAG         总题数: 30 正确数: 17 准确率: 56.67%
+
+1、多跳推理：AgenticGraphRAG 12/12   GraphRAG  9/12
+AgenticGraphRAG几乎全部正确，GraphRAG也能完成多数，但是经常出现第二跳属性缺失
+
+2、交集推理：AgenticGraphRAG 6/9   GraphRAG  2/9
+这是差距最大的地方，GraphRAG大量出现只找到一个、不知道、无法确认。
+Agent虽然偶尔Recall过高加入错误企业。但是整体Recall明显更高。确实提高了复杂检索能力。
+
+3、全局总结：AgenticGraphRAG 5/6   GraphRAG  4/6
+Agent回答更加丰富，GraphRAG往往回答比较保守。说明Agent能够融合更多检索结果。
+
+4、枚举：AgenticGraphRAG 3/3   GraphRAG  2/3
+Agent比Graph覆盖更多。但是仍然存在漏项。说明Retriever还有优化空间。
+
+与传统GraphRAG相比，AgenticGraphRAG在复杂推理任务（尤其是交集推理、多跳推理以及开放总结）中表现更稳定，能够获得更高的知识覆盖率和更完整的答案；代价是推理时间明显增加。

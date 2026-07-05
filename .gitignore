@@ -1,0 +1,44 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+
+# IDE
+.idea/
+.vscode/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Environment
+.venv/
+venv/
+env/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+
+# Cache
+.cache/
+
+# Neo4j
+Database/neo4j/
+
+# Vector Database
+vector_db/
+embedding_db/
+
+# Models
+*.bin
+*.ckpt
+*.pt
+*.pth
+*.safetensors
+
+# Evaluation Results
+eval_*.json
