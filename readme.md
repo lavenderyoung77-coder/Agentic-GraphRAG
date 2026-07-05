@@ -71,7 +71,7 @@ AgenticGraphRAG
 
 整个系统采用如下工作流程：
 
-[text](framework.pdf)
+![alt text](framework.png)
 
 ---
 
